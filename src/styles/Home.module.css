@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #fafafa;
+  overflow-y: hidden;
+}
+
+.chatList {
+  width: 610px;
+  box-sizing: border-box;
+}
+
+.messages {
+  flex: 1;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100vh; 
+  overflow: hidden;
+}
+
+.title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 42px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #252525;
+  margin-bottom: 34px;
+  margin-left: 40px;
+  margin-top: 40px;
+}

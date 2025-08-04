@@ -1,0 +1,97 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;        
+  justify-content: center;    
+  min-height: 100vh;         
+  width: 100%;               
+  box-sizing: border-box;          
+}
+
+
+.logo {
+  width: 57px;
+  height: 57px;
+}
+
+.title {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+.titleText {
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #252525;
+}
+
+.inputsBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.inputsTitle {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #252525;
+}
+
+.inputBlock {
+  width: 580px;
+  height: 65px;
+  border: 1.88px solid #362748;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  font-weight: 500;
+}
+
+.inputBlock input {
+  background-color: transparent;
+  border-color: transparent;
+  caret-color: black;
+  color: black;
+  width: 100%;
+  height: 100%;
+  font-size: 17px;
+}
+
+.input ::placeholder {
+  color: #a1a1a1;
+}
+
+.button {
+  width: 580px;
+  height: 65px;
+  background-color: #362748;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

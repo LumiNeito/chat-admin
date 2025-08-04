@@ -1,0 +1,91 @@
+.container {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  margin-left: 40px;
+  margin-right: 20px;
+  padding-bottom: 10px;
+}
+
+.inputBlock {
+  position: relative;
+  padding: 15px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #fff;
+  flex: 1;
+}
+
+.input {
+  flex: 1;
+  background-color: transparent;
+  border-color: transparent;
+  font-size: 21px;
+  caret-color: black;
+  color: #252525;
+}
+
+.searchButton {
+  border-radius: 100%;
+  background-color: #bad63e;
+  height: 57px;
+  width: 57px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.resultsContainer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 10;
+  margin-top: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.resultsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resultItem {
+  padding: 12px;
+  cursor: pointer;
+  color: #252525;
+}
+
+.resultItem:hover {
+  background-color: #f0f0f0;
+}
+
+.loading,
+.noResults {
+  padding: 12px;
+  color: #888;
+}
+
+@media (max-width: 400px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .inputBlock {
+    width: 100%;
+  }
+  .searchButton {
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 22px;
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "schemaFile": "https://rm-hotline.ru/api/chat/openapi.json",
+    "apiFile": "../src/store/api/chat-base-api.ts",
+    "apiImport": "chatBaseApi",
+    "outputFile": "../src/store/api/chat-api.ts",
+    "exportName": "chatApi",
+    "hooks": true
+}

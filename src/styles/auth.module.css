@@ -1,0 +1,10 @@
+.authPage {
+  background-color: #ffff;
+  height: 100vh;
+}
+
+.loginFormBlock {
+  display: flex;
+  height: 100%;
+  justify-self: center;
+}

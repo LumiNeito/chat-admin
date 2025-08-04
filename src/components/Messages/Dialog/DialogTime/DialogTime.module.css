@@ -1,0 +1,26 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 7.5px;
+}
+
+.bubbles {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.time {
+  font-size: 16.5px;
+  font-weight: 500;
+  color: #a1a1a1;
+  line-height: 130%;
+}
+
+.timeLeft {
+  align-self: flex-end;
+}
+
+.timeRight {
+  align-self: flex-start;
+}

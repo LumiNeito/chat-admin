@@ -1,0 +1,108 @@
+.message {
+  max-width: 80%;
+  padding: 20px;
+  font-size: 19.5px;
+  box-shadow: 0 0 25.5px 0 rgba(101, 101, 101, 0.1);
+  line-height: 130%;
+  color: #362748;
+  width: fit-content;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-wrap: break-word;
+}
+
+.left {
+  background-color: #fff;
+  margin-left: auto;
+  text-align: right;
+  border-top-left-radius: 22.5px;
+  border-bottom-left-radius: 22.5px;
+  border-top-right-radius: 1.5px;
+  border-bottom-right-radius: 22.5px;
+}
+
+.right {
+  background-color: #bad63e;
+  margin-right: auto;
+  border-top-left-radius: 1.5px;
+  border-bottom-left-radius: 22.5px;
+  border-top-right-radius: 22.5px;
+  border-bottom-right-radius: 22.5px;
+}
+
+
+
+.textContent {
+  white-space: pre-wrap;
+}
+
+.filesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fileWrapper {
+  max-width: 100%;
+}
+
+.fileImage {
+  max-width: 100%;
+  max-height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.fileLink {
+  color: #3b82f6;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalImage {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.closeButton {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.closeButton:hover {
+  color: red;
+}

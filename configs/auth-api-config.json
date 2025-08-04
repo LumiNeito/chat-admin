@@ -1,0 +1,8 @@
+{
+    "schemaFile": "https://rm-hotline.ru/api/chat/schema",
+    "apiFile": "../src/store/api/auth-base-api.ts",
+    "apiImport": "authBaseApi",
+    "outputFile": "../src/store/api/auth-api.ts",
+    "exportName": "authApi",
+    "hooks": true
+}

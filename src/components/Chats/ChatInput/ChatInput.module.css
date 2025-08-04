@@ -1,0 +1,139 @@
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 1em;
+}
+
+.inputArea {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.inputAreaExpanded {
+  align-items: flex-end;
+}
+
+.messageBox {
+  padding: 0px 15px;
+  border-radius: 22px;
+  display: flex;
+  gap: 12px;
+  background-color: #fff;
+  flex: 1;
+  align-items: center;
+}
+
+.textEntry {
+  flex: 1;
+  background-color: transparent;
+  border: none;
+  font-size: 21px;
+  caret-color: black;
+  color: #252525;
+  resize: none;
+  overflow-y: auto;
+  min-height: 57px;
+  max-height: 100px;
+  line-height: 1.4em;
+  padding: 12px;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+  display: block;
+}
+
+.attachIcon {
+  border-radius: 100%;
+  background-color: #fff;
+  height: 57px;
+  width: 57px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sendIcon {
+  border-radius: 100%;
+  background-color: #bad63e;
+  height: 57px;
+  width: 57px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.uploadedFilesContainer {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.uploadedFileItem {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  box-sizing: border-box;
+  flex-direction: column;
+  font-size: 12px;
+  color: #333;
+}
+
+.uploadedFileImage {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.uploadedFilePlaceholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.fileIcon {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.fileName {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 70px;
+  text-align: center;
+}
+
+.removeFileButton {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  border: none;
+  background: transparent;
+  color: #999;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  user-select: none;
+  transition: color 0.2s;
+}
+
+.removeFileButton:hover {
+  color: #e74c3c;
+}
